@@ -19,7 +19,7 @@ average R, risk per trade, and the firm's drawdown rules.
 ## Why I built it
 
 Most traders who fail prop evaluations don't fail because their
-strategy has no edge — they fail because their position sizing makes
+strategy has no edge. They fail because their position sizing makes
 the drawdown limit mathematically unsurvivable. This tool makes that
 visible: at a 45% win rate and 1.8R average win, risking $100/trade
 passes ~97% of simulated evals, while risking $1,000/trade passes
